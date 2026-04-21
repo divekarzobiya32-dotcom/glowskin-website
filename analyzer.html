@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Analyzer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="analyzer-bg">
+
+<div class="navbar">
+  <a href="index.html">Home</a>
+</div>
+
+<div class="box">
+
+<h2>Skin Analyzer</h2>
+
+<!-- STEP 1 -->
+<div class="step" style="display:block;">
+  <p>Skin After 2 hours of washing?</p>
+  <button onclick="nextStep('dry')">Dry</button>
+  <button onclick="nextStep('oily')">Oily</button>
+  <button onclick="nextStep('normal')">Normal</button>
+  <button onclick="nextStep('combination')">Combination</button>
+</div>
+
+<!-- STEP 2 -->
+<div class="step" style="display:none;">
+  <p>Acne?</p>
+  <button onclick="nextStep('oily')">Often</button>
+  <button onclick="nextStep('combination')">Sometimes</button>
+  <button onclick="nextStep('normal')">Rare</button>
+  <button onclick="nextStep('dry')">Never</button>
+</div>
+
+<!-- STEP 3 -->
+<div class="step" style="display:none;">
+  <p>Pores?</p>
+  <button onclick="nextStep('oily')">Large</button>
+  <button onclick="nextStep('combination')">Medium</button>
+  <button onclick="nextStep('normal')">Small</button>
+  <button onclick="nextStep('dry')">Very Small</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
